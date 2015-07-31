@@ -1,4 +1,3 @@
-### Javadoc
 * [Aplot](https://github.com/koyamalmsteen/JudasFX/tree/master/workspace/Aplot/doc/index.html)
 * [Iplot](https://github.com/koyamalmsteen/JudasFX/tree/master/workspace/Iplot/doc/index.html)
 * [JnlpGenerator](https://github.com/koyamalmsteen/JudasFX/tree/master/workspace/JnlpGenerator/doc/index.html)
