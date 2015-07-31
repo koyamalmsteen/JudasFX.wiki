@@ -1,5 +1,9 @@
 Welcome to the JudasFX wiki!
 
+### For User
+Tutorial
+
+### For Developer
 ### Javadoc
 * [Aplot](https://github.com/koyamalmsteen/JudasFX/tree/master/workspace/Aplot/doc/index.html)
 * [Iplot](https://github.com/koyamalmsteen/JudasFX/tree/master/workspace/Iplot/doc/index.html)
