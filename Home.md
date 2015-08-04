@@ -5,4 +5,4 @@ Welcome to the JudasFX wiki!
 * [Help](https://github.com/koyamalmsteen/JudasFX/wiki/Help)
 
 ### For developer
-* [API](https://github.com/koyamalmsteen/JudasFX/wiki/Javadoc)
+* [Javadoc](https://github.com/koyamalmsteen/JudasFX/wiki/Javadoc)
